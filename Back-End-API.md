@@ -119,13 +119,12 @@
 |---|---|---|---|
 |sido|String|Yes|요청 검증을 위한 키|
 |sigungu|String|Yes|요청 검증을 위한 키|
-|address|String|-|주소 (ex.능동로 209)|
-|address_dong|String|-|하위 행정구역 동/읍/면 주소 (ex.행신동)|
+|address|String|-|주소 (ex.능동로)|
 |name|String|-|상호명 (ex.낙지)|
 |type|String|-|업종명 (ex.한식)|
 
 **주소로 검색하고자 하는 경우**
-```address``` 와 ```address_dong``` 둘 중 하나는 필수
+```address``` 필수
 
 **상호명으로 검색하고자 하는 경우**
 ```name``` 필수
