@@ -8,7 +8,7 @@
 |---|---|---|---|
 |id|String|No|네이버 API 요청 아이디|
 |key|String|No|네이버 API 요청 키|
-|address|String|Yes|주소(ex.서울시 군자동 능동로 209)|
+|address|String|Yes|주소 (ex.서울시 군자동 능동로 209)|
 |coordinate|String|Yes|결과가 복수일 시 거리에 따라 우선순위를 부여하기 위한 좌표|
 
 ### Response
@@ -119,10 +119,10 @@
 |---|---|---|---|
 |sido|String|Yes|요청 검증을 위한 키|
 |sigungu|String|Yes|요청 검증을 위한 키|
-|address|String|-|주소(ex.능동로 209)|
+|address|String|-|주소 (ex.능동로 209)|
 |address_dong|String|-|하위 행정구역 동/읍/면 주소 (ex.행신동)|
-|name|String|-|하위 행정구역 동/읍/면 주소 (ex.행신동)|
-|type|String|-|하위 행정구역 동/읍/면 주소 (ex.행신동)|
+|name|String|-|상호명 (ex.낙지)|
+|type|String|-|업종명 (ex.한식)|
 
 **주소로 검색하고자 하는 경우**
 ```address``` 와 ```address_dong``` 둘 중 하나는 필수
