@@ -125,7 +125,7 @@ GET 형식으로 request를 보내주세요
 GET 형식으로 request를 보내주세요
 
 **Example**
-```http://devx.kr:9991/zeropay?sido=1&sigungu=7&address=중앙로```
+```http://devx.kr:9991/zeropay?sido=1&sigungu=7&address=중앙로&type=편의점&max=100```
 
 ### Request
 
@@ -153,21 +153,85 @@ GET 형식으로 request를 보내주세요
 **Example**
 ```
 [
-  { 
-    "shop_index":31087,
-    "shop_name":"낙지에보쌈한점",
-    "shop_sido":1,
-    "shop_sigungu":2,
-    "shop_address":"양재대로116길 8 (길동) 2층",
-    "shop_type":"한식"
+  {
+    "shop_index": 5109,
+    "shop_name": "GS25 구로은혜점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로15길 87 (고척동 220-16)",
+    "shop_type": "편의점"
   },
   {
-    "shop_index":31093,
-    "shop_name":"낙지이야기",
-    "shop_sido":1,
-    "shop_sigungu":2,
-    "shop_address":"상일로5길 8-11 1층",
-    "shop_type":"한식"
+    "shop_index": 5845,
+    "shop_name": "GS25고척센츄리점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로12길 12, 상가 101호(고척1동 320, 센츄리)",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 5994,
+    "shop_name": "GS25구로중앙로점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로3길 12 (고척동 76-22)",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 6005,
+    "shop_name": "GS25구로한일점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로15길 151, 101동 105호(고척2동 337, 한일유앤아이)",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 93844,
+    "shop_name": "세븐일레븐 고척푸르지오점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로109 (고척동, 고척파크푸리지오) (주)코리아세븐 고척푸르지오점",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 93923,
+    "shop_name": "세븐일레븐 구로고척본점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로 85(고척동, 라이프플러스 102호) (주)코리아세븐 구로고척본점",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 109604,
+    "shop_name": "씨유고척리가점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로14길 23, (고척동)",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 109760,
+    "shop_name": "씨유구로리더스점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로6길 22, 1층 101호, 102호(고척동, 대림리더스오피스텔)",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 110980,
+    "shop_name": "씨유신원프라자점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로1길 18-18, (고척동, 신원프라자) 1층",
+    "shop_type": "편의점"
+  },
+  {
+    "shop_index": 143692,
+    "shop_name": "이마트24고척유니츠점",
+    "shop_sido": 1,
+    "shop_sigungu": 7,
+    "shop_address": "중앙로14길 7 1층",
+    "shop_type": "편의점"
   }
 ]
 ```
