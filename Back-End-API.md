@@ -2,6 +2,13 @@
 
 ## Geocoding via Naver
 
+**```http://devx.kr:9991/geocode```**
+
+GET 형식으로 request를 보내주세요
+
+**Example**
+```http://devx.kr:9991/geocode?address=성신로%2099&coordinate=127.1054328,37.3595963```
+
 ### Request
 
 |Field|Type|Essential|Description|
@@ -113,15 +120,23 @@
 
 ## ZeroPay Shop Search
 
+**```http://devx.kr:9991/zeropay```**
+
+GET 형식으로 request를 보내주세요
+
+**Example**
+```http://devx.kr:9991/zeropay?sido=1&sigungu=7&address=중앙로```
+
 ### Request
 
 |Field|Type|Essential|Description|
 |---|---|---|---|
-|sido|String|Yes|요청 검증을 위한 키|
-|sigungu|String|Yes|요청 검증을 위한 키|
+|sido|Number|Yes|요청 검증을 위한 키|
+|sigungu|Number|Yes|요청 검증을 위한 키|
 |address|String|-|주소 (ex.능동로)|
 |name|String|-|상호명 (ex.낙지)|
 |type|String|-|업종명 (ex.한식)|
+|max|Number|No|결과가 많을 경우 받을 한도 (ex.100) (최대값 1000)|
 
 **주소로 검색하고자 하는 경우**
 ```address``` 필수
