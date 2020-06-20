@@ -1,1 +1,1 @@
-Welcome to the Paymap-Server wiki!
+[PAY-MAP BACK-END API DOCUMENT](https://github.com/pay-map/Paymap-Server/wiki/Back-End-API)
