@@ -7,7 +7,7 @@
 GET 형식으로 request를 보내주세요
 
 **Example**
-```http://devx.kr:9991/geocode?address=성신로%2099&coordinate=127.1054328,37.3595963```
+```http://devx.kr:9991/geocode?address=성신로%2099|성신로%2097&coordinate=127.1054328,37.3595963```
 
 ### Request
 
@@ -15,7 +15,7 @@ GET 형식으로 request를 보내주세요
 |---|---|---|---|
 |id|String|No|네이버 API 요청 아이디|
 |key|String|No|네이버 API 요청 키|
-|address|String|Yes|'|'로 구분되는 주소 배열 (ex.고양시 성신로 99 | 성신로 97)|
+|address|String|Yes|"\|"로 구분되는 주소 배열 (ex.고양시 성신로 99 \| 성신로 97)|
 |coordinate|String|Yes|결과가 복수일 시 거리에 따라 우선순위를 부여하기 위한 좌표|
 
 ### Response
