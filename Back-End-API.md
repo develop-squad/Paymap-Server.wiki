@@ -15,7 +15,7 @@ GET 형식으로 request를 보내주세요
 |---|---|---|---|
 |id|String|No|네이버 API 요청 아이디|
 |key|String|No|네이버 API 요청 키|
-|address|String|Yes|주소 (ex.서울시 군자동 능동로 209)|
+|address|String|Yes|'|'로 구분되는 주소 배열 (ex.고양시 성신로 99 | 성신로 97)|
 |coordinate|String|Yes|결과가 복수일 시 거리에 따라 우선순위를 부여하기 위한 좌표|
 
 ### Response
@@ -23,99 +23,194 @@ GET 형식으로 request를 보내주세요
 
 **Example**
 ```
-{
-  "status": "OK",
-  "meta": {
-    "totalCount": 1,
-    "page": 1,
-    "count": 1
+[
+  {
+    "status": "OK",
+    "meta": {
+      "totalCount": 1,
+      "page": 1,
+      "count": 1
+    },
+    "addresses": [
+      {
+        "roadAddress": "경기도 고양시 덕양구 성신로 99 햇빛마을19단지아파트",
+        "jibunAddress": "경기도 고양시 덕양구 행신동 903 햇빛마을19단지아파트",
+        "englishAddress": "99, Seongsin-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, Republic of Korea",
+        "addressElements": [
+          {
+            "types": [
+              "SIDO"
+            ],
+            "longName": "경기도",
+            "shortName": "경기도",
+            "code": ""
+          },
+          {
+            "types": [
+              "SIGUGUN"
+            ],
+            "longName": "고양시 덕양구",
+            "shortName": "고양시 덕양구",
+            "code": ""
+          },
+          {
+            "types": [
+              "DONGMYUN"
+            ],
+            "longName": "행신동",
+            "shortName": "행신동",
+            "code": ""
+          },
+          {
+            "types": [
+              "RI"
+            ],
+            "longName": "",
+            "shortName": "",
+            "code": ""
+          },
+          {
+            "types": [
+              "ROAD_NAME"
+            ],
+            "longName": "성신로",
+            "shortName": "성신로",
+            "code": ""
+          },
+          {
+            "types": [
+              "BUILDING_NUMBER"
+            ],
+            "longName": "99",
+            "shortName": "99",
+            "code": ""
+          },
+          {
+            "types": [
+              "BUILDING_NAME"
+            ],
+            "longName": "햇빛마을19단지아파트",
+            "shortName": "햇빛마을19단지아파트",
+            "code": ""
+          },
+          {
+            "types": [
+              "LAND_NUMBER"
+            ],
+            "longName": "903",
+            "shortName": "903",
+            "code": ""
+          },
+          {
+            "types": [
+              "POSTAL_CODE"
+            ],
+            "longName": "10483",
+            "shortName": "10483",
+            "code": ""
+          }
+        ],
+        "x": "126.8401797",
+        "y": "37.6280612",
+        "distance": 37905.64
+      }
+    ],
+    "errorMessage": ""
   },
-  "addresses": [
-    {
-      "roadAddress": "경기도 고양시 덕양구 성신로 99 햇빛마을19단지아파트",
-      "jibunAddress": "경기도 고양시 덕양구 행신동 903 햇빛마을19단지아파트",
-      "englishAddress": "99, Seongsin-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, Republic of Korea",
-      "addressElements": [
-        {
-          "types": [
-            "SIDO"
-          ],
-          "longName": "경기도",
-          "shortName": "경기도",
-          "code": ""
-        },
-        {
-          "types": [
-            "SIGUGUN"
-          ],
-          "longName": "고양시 덕양구",
-          "shortName": "고양시 덕양구",
-          "code": ""
-        },
-        {
-          "types": [
-            "DONGMYUN"
-          ],
-          "longName": "행신동",
-          "shortName": "행신동",
-          "code": ""
-        },
-        {
-          "types": [
-            "RI"
-          ],
-          "longName": "",
-          "shortName": "",
-          "code": ""
-        },
-        {
-          "types": [
-            "ROAD_NAME"
-          ],
-          "longName": "성신로",
-          "shortName": "성신로",
-          "code": ""
-        },
-        {
-          "types": [
-            "BUILDING_NUMBER"
-          ],
-          "longName": "99",
-          "shortName": "99",
-          "code": ""
-        },
-        {
-          "types": [
-            "BUILDING_NAME"
-          ],
-          "longName": "햇빛마을19단지아파트",
-          "shortName": "햇빛마을19단지아파트",
-          "code": ""
-        },
-        {
-          "types": [
-            "LAND_NUMBER"
-          ],
-          "longName": "903",
-          "shortName": "903",
-          "code": ""
-        },
-        {
-          "types": [
-            "POSTAL_CODE"
-          ],
-          "longName": "10483",
-          "shortName": "10483",
-          "code": ""
-        }
-      ],
-      "x": "126.8401797",
-      "y": "37.6280612",
-      "distance": 37905.64
-    }
-  ],
-  "errorMessage": ""
-}
+  {
+    "status": "OK",
+    "meta": {
+      "totalCount": 1,
+      "page": 1,
+      "count": 1
+    },
+    "addresses": [
+      {
+        "roadAddress": "경기도 고양시 덕양구 성신로 97 햇빛마을19단지",
+        "jibunAddress": "경기도 고양시 덕양구 행신동 904 햇빛마을19단지",
+        "englishAddress": "97, Seongsin-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, Republic of Korea",
+        "addressElements": [
+          {
+            "types": [
+              "SIDO"
+            ],
+            "longName": "경기도",
+            "shortName": "경기도",
+            "code": ""
+          },
+          {
+            "types": [
+              "SIGUGUN"
+            ],
+            "longName": "고양시 덕양구",
+            "shortName": "고양시 덕양구",
+            "code": ""
+          },
+          {
+            "types": [
+              "DONGMYUN"
+            ],
+            "longName": "행신동",
+            "shortName": "행신동",
+            "code": ""
+          },
+          {
+            "types": [
+              "RI"
+            ],
+            "longName": "",
+            "shortName": "",
+            "code": ""
+          },
+          {
+            "types": [
+              "ROAD_NAME"
+            ],
+            "longName": "성신로",
+            "shortName": "성신로",
+            "code": ""
+          },
+          {
+            "types": [
+              "BUILDING_NUMBER"
+            ],
+            "longName": "97",
+            "shortName": "97",
+            "code": ""
+          },
+          {
+            "types": [
+              "BUILDING_NAME"
+            ],
+            "longName": "햇빛마을19단지",
+            "shortName": "햇빛마을19단지",
+            "code": ""
+          },
+          {
+            "types": [
+              "LAND_NUMBER"
+            ],
+            "longName": "904",
+            "shortName": "904",
+            "code": ""
+          },
+          {
+            "types": [
+              "POSTAL_CODE"
+            ],
+            "longName": "10483",
+            "shortName": "10483",
+            "code": ""
+          }
+        ],
+        "x": "126.8395999",
+        "y": "37.6272945",
+        "distance": 37870.32
+      }
+    ],
+    "errorMessage": ""
+  }
+]
 ```
 
 ## ZeroPay Shop Search
